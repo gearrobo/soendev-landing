@@ -1,166 +1,63 @@
 <!doctype html>
 <html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07111f">
-  <meta name="description" content="SoenDev — engineering, IoT, AI vision, and software solutions for real-world operations.">
-  <title>SoenDev — Technology, engineered for the real world</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
-</head>
-<body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="SoenDev home">
-      <span class="brand-mark"><span></span><span></span><span></span></span>
-      <span>SOEN<span class="brand-light">DEV</span><small>ENGINEERING THE POSSIBLE</small></span>
-    </a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#solutions" data-i18n="nav_solutions">Solusi</a>
-      <a href="#work" data-i18n="nav_work">Proyek</a>
-      <a href="#about" data-i18n="nav_about">Tentang</a>
-      <a href="#contact" data-i18n="nav_contact">Kontak</a>
-    </nav>
-    <div class="header-actions">
-      <button class="lang-switch" id="langToggle" type="button" aria-label="Switch language">EN</button>
-      <a class="button button-small button-outline header-cta" href="#contact" data-i18n="nav_cta">Mulai diskusi <span>↗</span></a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <!-- SoenDev Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+    <meta name="theme-color" content="#071b35">
+    
+    <title>SoenDev — Technology Solutions</title><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+<div class="top">● Technology solutions for real-world operations <span>IoT · AI Vision · Embedded · Software</span></div>
+<header>
+  <a class="brand" href="#">
+    <img
+      src="assets/images/soendev-logo.png"
+      alt="SoenDev Software Engineering Development"
+      class="brand-logo"
+    >
+  </a>
+  <button id="menu">☰</button><nav id="nav">
+    <a href="#home">Beranda</a>
+    <a href="#solutions">Solusi</a>
+    <a href="#products">Produk</a>
+    <a href="#projects">Proyek</a>
+    <a href="#about">Tentang</a>
+    <a href="#faq">FAQ</a></nav>
+    <div class="headright">
+      <button id="lang">ID | EN</button>
+      <a class="pill" href="#contact">◉ Hubungi Kami</a>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span><span data-i18n="hero_eyebrow">INDEPENDENT TECHNOLOGY & ENGINEERING</span></div>
-        <h1 data-i18n="hero_title">Teknologi yang bekerja.<br><em>Solusi yang berdampak.</em></h1>
-        <p class="hero-lead" data-i18n="hero_lead">Kami merancang dan membangun solusi digital, IoT, dan sistem cerdas yang membantu bisnis memahami kondisi, mengotomatisasi proses, dan mengambil keputusan lebih baik.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#solutions" data-i18n="hero_primary">Jelajahi solusi <span>↗</span></a>
-          <a class="text-link" href="#work" data-i18n="hero_secondary">Lihat area keahlian <span>↓</span></a>
-        </div>
-        <div class="hero-footnote"><span class="mono">01 / 04</span><span data-i18n="hero_note">FROM HARDWARE TO INTELLIGENT SOFTWARE</span></div>
+<main>
+  <section class="hero" id="home">
+    <div class="shade"></div>
+    <div class="hero-copy">
+      <small>IoT · AI VISION · EMBEDDED · SOFTWARE</small>
+      <h1>Solusi Teknologi<br>untuk Monitoring,<br>Otomasi, dan AI Vision</h1>
+      <p>SoenDev mengembangkan solusi berbasis IoT, CCTV AI, embedded system, dan aplikasi monitoring yang andal, efisien, dan siap digunakan di berbagai sektor.</p>
+      <a class="pill" href="#solutions">Lihat Solusi ↗</a> <a class="pill white" href="#projects">▷ Lihat Proyek</a>
+    </div><div class="hero-facts">
+      <div>⌁ <b>IoT & Monitoring</b><small>Lingkungan, pertanian, industri</small>
       </div>
-      <div class="hero-visual" aria-label="Abstract technology network illustration">
-        <div class="visual-topline"><span>SOENDEV / SYSTEMS LAB</span><span class="live-dot">● <b data-i18n="visual_status">SYSTEMS THINKING</b></span></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-        <div class="core">
-          <div class="core-inner"><span class="core-symbol">S<span>/</span>D</span><small>CONNECTED<br>INTELLIGENCE</small></div>
-        </div>
-        <div class="node node-a"><span class="node-icon">◈</span><b>IoT</b><small>SENSING</small></div>
-        <div class="node node-b"><span class="node-icon">⌁</span><b>AI</b><small>ANALYTICS</small></div>
-        <div class="node node-c"><span class="node-icon">▦</span><b>WEB</b><small>PLATFORMS</small></div>
-        <div class="node node-d"><span class="node-icon">⌘</span><b>EDGE</b><small>DEVICES</small></div>
-        <div class="visual-coordinates mono">-06.2000 / 106.8167<br>BUILDING WHAT'S NEXT</div>
+      <div>◉ <b>AI & Computer Vision</b><small>CCTV, counting, analytics</small>
       </div>
-      <div class="hero-scroll"><span></span><small data-i18n="scroll">SCROLL TO EXPLORE</small></div>
-    </section>
-
-    <section class="ticker" aria-label="Capabilities">
-      <div class="ticker-track"><span>INTERNET OF THINGS</span><b>✳</b><span>AI & COMPUTER VISION</span><b>✳</b><span>SOFTWARE ENGINEERING</span><b>✳</b><span>EMBEDDED SYSTEMS</span><b>✳</b><span>INTERNET OF THINGS</span><b>✳</b><span>AI & COMPUTER VISION</span><b>✳</b></div>
-    </section>
-
-    <section class="section section-wrap" id="solutions">
-      <div class="section-heading reveal">
-        <div><div class="eyebrow"><span class="eyebrow-number">01</span><span data-i18n="solutions_eyebrow">WHAT WE DO</span></div><h2 data-i18n="solutions_title">Dari ide menjadi<br><em>sistem yang nyata.</em></h2></div>
-        <p data-i18n="solutions_intro">Menghubungkan perangkat, data, dan aplikasi dalam satu ekosistem yang dirancang sesuai kebutuhan operasional.</p>
-      </div>
-      <div class="solution-grid">
-        <article class="solution-card reveal">
-          <div class="card-top"><span class="card-index">01 — CONNECT</span><span class="card-arrow">↗</span></div>
-          <div class="solution-icon icon-iot"><span>⌁</span><i></i><i></i><i></i></div>
-          <h3 data-i18n="s1_title">IoT & Monitoring</h3>
-          <p data-i18n="s1_desc">Pemantauan sensor, telemetri, konektivitas, dan perangkat lapangan secara terukur.</p>
-          <div class="tag-row"><span>ESP32</span><span>MQTT</span><span>LoRa</span></div>
-        </article>
-        <article class="solution-card reveal">
-          <div class="card-top"><span class="card-index">02 — PERCEIVE</span><span class="card-arrow">↗</span></div>
-          <div class="solution-icon icon-ai"><span>◎</span><i></i><i></i><i></i></div>
-          <h3 data-i18n="s2_title">AI & Computer Vision</h3>
-          <p data-i18n="s2_desc">Analisis video dan pengenalan objek untuk membantu memahami aktivitas di area operasional.</p>
-          <div class="tag-row"><span>YOLO</span><span>EDGE AI</span><span>CCTV</span></div>
-        </article>
-        <article class="solution-card reveal">
-          <div class="card-top"><span class="card-index">03 — BUILD</span><span class="card-arrow">↗</span></div>
-          <div class="solution-icon icon-software"><span>⌘</span><i></i><i></i><i></i></div>
-          <h3 data-i18n="s3_title">Software & Platforms</h3>
-          <p data-i18n="s3_desc">Dashboard, aplikasi web, API, dan sistem informasi yang menyatukan alur kerja.</p>
-          <div class="tag-row"><span>WEB APPS</span><span>API</span><span>DATABASE</span></div>
-        </article>
-        <article class="solution-card reveal">
-          <div class="card-top"><span class="card-index">04 — INTEGRATE</span><span class="card-arrow">↗</span></div>
-          <div class="solution-icon icon-embedded"><span>▣</span><i></i><i></i><i></i></div>
-          <h3 data-i18n="s4_title">Embedded Engineering</h3>
-          <p data-i18n="s4_desc">Perancangan perangkat elektronik, firmware, integrasi sensor, dan sistem berdaya rendah.</p>
-          <div class="tag-row"><span>PCB</span><span>FIRMWARE</span><span>LOW POWER</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="feature-band">
-      <div class="section-wrap feature-layout">
-        <div class="feature-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-number">02</span><span data-i18n="approach_eyebrow">HOW WE THINK</span></div>
-          <h2 data-i18n="approach_title">Bukan sekadar teknologi.<br><em>Teknologi yang tepat guna.</em></h2>
-          <p data-i18n="approach_desc">Setiap proyek dimulai dari masalah nyata. Kami memilih pendekatan yang masuk akal, membangun secara bertahap, lalu menghubungkan hasilnya dengan kebutuhan pengguna.</p>
-          <a class="text-link" href="#about" data-i18n="approach_link">Kenali pendekatan kami <span>↗</span></a>
-        </div>
-        <div class="process-list reveal">
-          <div class="process-item"><span>01</span><div><h3 data-i18n="p1_title">Understand</h3><p data-i18n="p1_desc">Memahami kebutuhan, lingkungan, dan batasan.</p></div><b>↗</b></div>
-          <div class="process-item"><span>02</span><div><h3 data-i18n="p2_title">Engineer</h3><p data-i18n="p2_desc">Merancang arsitektur hardware dan software.</p></div><b>↗</b></div>
-          <div class="process-item"><span>03</span><div><h3 data-i18n="p3_title">Integrate</h3><p data-i18n="p3_desc">Menghubungkan perangkat, data, dan platform.</p></div><b>↗</b></div>
-          <div class="process-item"><span>04</span><div><h3 data-i18n="p4_title">Improve</h3><p data-i18n="p4_desc">Menguji, mengevaluasi, dan menyempurnakan.</p></div><b>↗</b></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-wrap" id="work">
-      <div class="section-heading reveal">
-        <div><div class="eyebrow"><span class="eyebrow-number">03</span><span data-i18n="work_eyebrow">AREAS OF APPLICATION</span></div><h2 data-i18n="work_title">Teknologi untuk<br><em>tantangan sehari-hari.</em></h2></div>
-        <p data-i18n="work_intro">Beberapa area solusi yang dapat dikembangkan dan disesuaikan dengan kebutuhan bisnis maupun lingkungan.</p>
-      </div>
-      <div class="work-grid">
-        <article class="work-card work-large reveal">
-          <div class="work-art art-monitor"><div class="monitor-grid"></div><div class="monitor-screen"><div class="screen-head"><span>FIELD MONITOR</span><span class="screen-live">● LIVE</span></div><div class="chart-line"><svg viewBox="0 0 420 120" preserveAspectRatio="none"><path d="M0 90 C35 80 45 92 75 62 S120 75 150 48 S195 65 225 35 S270 55 300 24 S350 45 420 10" fill="none" stroke="#54e2c0" stroke-width="2.5"/><path d="M0 90 C35 80 45 92 75 62 S120 75 150 48 S195 65 225 35 S270 55 300 24 S350 45 420 10 L420 120 L0 120Z" fill="url(#fade)"/><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#54e2c0" stop-opacity=".22"/><stop offset="1" stop-color="#54e2c0" stop-opacity="0"/></linearGradient></defs></svg></div><div class="screen-stats"><span><b>24.8°</b><small>TEMPERATURE</small></span><span><b>68%</b><small>HUMIDITY</small></span><span><b>ONLINE</b><small>DEVICE STATUS</small></span></div></div></div>
-          <div class="work-caption"><span class="work-label" data-i18n="w1_label">CONNECTED ENVIRONMENTS</span><h3 data-i18n="w1_title">Environmental monitoring</h3><p data-i18n="w1_desc">Data sensor dan status perangkat dalam satu dashboard.</p></div>
-        </article>
-        <article class="work-card reveal">
-          <div class="work-art art-vision"><div class="vision-frame"><div class="person person-one"></div><div class="person person-two"></div><div class="detect-box box-one"><small>PERSON 01</small></div><div class="detect-box box-two"><small>PERSON 02</small></div><div class="vision-cross">AI VISION / EDGE</div></div></div>
-          <div class="work-caption"><span class="work-label" data-i18n="w2_label">INTELLIGENT SPACES</span><h3 data-i18n="w2_title">Video analytics</h3><p data-i18n="w2_desc">Deteksi objek dan penghitungan aktivitas berbasis kamera.</p></div>
-        </article>
-        <article class="work-card reveal">
-          <div class="work-art art-device"><div class="pcb"><span class="pcb-chip">SD</span><span class="pcb-label">SENSOR NODE</span><i class="pin pin1"></i><i class="pin pin2"></i><i class="pin pin3"></i><i class="pin pin4"></i><i class="pcb-trace t1"></i><i class="pcb-trace t2"></i><i class="pcb-trace t3"></i></div></div>
-          <div class="work-caption"><span class="work-label" data-i18n="w3_label">EDGE & EMBEDDED</span><h3 data-i18n="w3_title">Smart devices</h3><p data-i18n="w3_desc">Perangkat sensor dan kontrol yang dirancang sesuai kebutuhan.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="about-section" id="about">
-      <div class="section-wrap about-layout">
-        <div class="about-stamp reveal"><div class="stamp-ring">SOENDEV • ENGINEERING • DIGITAL • SYSTEMS •</div><div class="stamp-center">S<span>/</span>D</div><span class="stamp-caption">THINK / MAKE / CONNECT</span></div>
-        <div class="about-copy reveal"><div class="eyebrow"><span class="eyebrow-number">04</span><span data-i18n="about_eyebrow">ABOUT SOENDEV</span></div><h2 data-i18n="about_title">Membangun jembatan<br>antara <em>dunia fisik</em><br>dan digital.</h2><p data-i18n="about_desc">SoenDev adalah identitas engineering dan pengembangan teknologi yang berfokus pada integrasi perangkat, perangkat lunak, dan data. Kami percaya solusi terbaik bukan yang paling rumit, tetapi yang paling relevan dan dapat diandalkan.</p><div class="about-meta"><span>HARDWARE <b>+</b> SOFTWARE <b>+</b> INTELLIGENCE</span><span class="mono">SD / 2026</span></div></div>
-      </div>
-    </section>
-
-    <section class="contact-section section-wrap" id="contact">
-      <div class="contact-panel reveal">
-        <div class="contact-orb"></div>
-        <div class="eyebrow"><span class="eyebrow-number">05</span><span data-i18n="contact_eyebrow">HAVE A CHALLENGE?</span></div>
-        <h2 data-i18n="contact_title">Mari bangun sesuatu<br><em>yang berarti.</em></h2>
-        <p data-i18n="contact_desc">Punya ide, kebutuhan sistem, atau tantangan operasional? Mari mulai dengan percakapan.</p>
-        <div class="contact-note"><span class="pulse"></span><span data-i18n="contact_note">CONTACT DETAILS WILL BE ADDED HERE</span></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span>SOEN<span class="brand-light">DEV</span><small>ENGINEERING THE POSSIBLE</small></span></a>
-    <p data-i18n="footer_text">Merancang teknologi untuk kebutuhan nyata.</p>
-    <div class="footer-bottom"><span>© <span id="year"></span> SOENDEV. ALL RIGHTS RESERVED.</span><a href="#top" data-i18n="back_top">Kembali ke atas ↑</a><span class="mono">BUILT WITH INTENT.</span></div>
-  </footer>
-</body>
-</html>
+      <div>▣ <b>Software & Platform</b><small>Dashboard, web & mobile</small></div>
+      <div>⌘ <b>Embedded Engineering</b><small>Desain perangkat & produksi</small></div>
+    </div>
+  </section>
+<section class="wrap section" id="solutions"><div class="head"><div><small>CARA KERJA</small><h2>Tiga Langkah Mewujudkan<br>Solusi Anda</h2></div><p>Dari perancangan hingga implementasi. SoenDev membantu Anda dengan proses yang jelas, cepat, dan sesuai kebutuhan.</p></div><div class="three"><article><div class="visual plan"><b>⌁</b><i></i><i></i><i></i></div><h3><em>1</em> Rancang Solusi</h3><p>Diskusi kebutuhan, survei lapangan, dan perancangan sistem.</p></article><article><div class="visual board"><b>SD</b><i></i><i></i></div><h3><em>2</em> Implementasi</h3><p>Pemasangan perangkat, integrasi sensor, CCTV, dan jaringan.</p></article><article><div class="visual dash"><b>98.6%</b><i></i><i></i><i></i></div><h3><em>3</em> Monitoring & Analitik</h3><p>Pantau data real-time melalui dashboard web dan mobile.</p></article></div></section>
+<section class="banner wrap"><div class="banner-photo"></div><div><small>LET'S ENGINEER IT</small><h2>Siap Membangun<br>Sistem Monitoring Anda?</h2><p>Dari perangkat, jaringan, hingga dashboard—semua dalam satu solusi terintegrasi.</p><a class="pill" href="#contact">Konsultasi Sekarang ↗</a></div></section>
+<section class="wrap section" id="projects"><div class="head"><div><small>PROYEK KAMI</small><h2>SoenDev dalam Aksi</h2><p>Berbagai implementasi solusi teknologi di lapangan.</p></div><a href="#contact">Diskusikan proyek Anda ↗</a></div><div class="projects"><article><img src="assets/images/hero-iot.png"><h3>Monitoring Lingkungan</h3><p>Pemantauan cuaca, curah hujan, dan kelembapan tanah berbasis IoT.</p></article><article><div class="photo bus"><span>AI PERSON DETECTION</span><i></i><i></i><i></i></div><h3>People Counting Bus</h3><p>Menghitung jumlah penumpang menggunakan AI (YOLO) di dalam bus.</p></article><article><div class="photo parking"><i></i><i></i><i></i><i></i></div><h3>Smart Parking</h3><p>Deteksi kendaraan, durasi parkir, dan laporan okupansi.</p></article><article><div class="photo network"><b>NETWORK<br>MONITORING</b><i></i><i></i><i></i></div><h3>Monitoring Jaringan</h3><p>Pemantauan Starlink, router, AP, dan penggunaan bandwidth.</p></article></div></section>
+<section class="platform wrap"><div><small>PLATFORM</small><h2>Explore SoenDev Platform</h2><p>Pantau, kelola, dan analisis data dari berbagai perangkat dalam satu aplikasi.</p><a class="pill" href="#contact">▣ Buka di Web</a> <a class="pill white" href="#contact">▷ Dashboard Demo</a></div><div class="monitor"><aside>SD<br><br>Overview<br><br>Monitoring<br><br>Devices<br><br>Reports</aside><div><b>Dashboard <small>● All systems operational</small></b><div class="stats"><span>Perangkat Aktif<strong>26</strong></span><span>Alert<strong>02</strong></span><span>Data Hari Ini<strong>1.24 TB</strong></span></div><div class="chart"></div></div></div><div class="phone"><b>SoenDev</b><small>Overview</small><strong>98.6%</strong><small>System health</small><p>● Device online</p><p>● Alerts clear</p></div></section>
+<section class="wrap section" id="about"><small>KEUNGGULAN</small><h2>Mengapa Memilih SoenDev?</h2><p class="muted">Solusi teknologi yang terintegrasi, andal, dan siap diimplementasikan.</p><div class="benefits"><article><b>⌘</b><h3>Terintegrasi</h3><p>Perangkat, jaringan, dan aplikasi dalam satu solusi.</p></article><article><b>ϟ</b><h3>Real-time</h3><p>Pantau data kapan saja dan di mana saja.</p></article><article><b>☷</b><h3>Fleksibel & Scalable</h3><p>Disesuaikan dengan kebutuhan dan skala proyek.</p></article><article><b>⌂</b><h3>Siap Produksi</h3><p>Desain perangkat dan produksi massal.</p></article></div></section>
+<section class="wrap section" id="products"><div class="head"><div><small>PRODUK & SOLUSI</small><h2>Perangkat & Solusi Unggulan</h2><p>Pilihan solusi yang dapat disesuaikan untuk kebutuhan Anda.</p></div><div class="arrows"><button data-scroll="-1">←</button><button data-scroll="1">→</button></div></div><div class="product-row" id="productRow"><article><div class="product sensor">SD</div><h3>SoenDev IoT Station</h3><p>Monitoring lingkungan, cuaca, hujan, tanah, dan air.</p></article><article><div class="product cam">◉</div><h3>CCTV AI Analytics</h3><p>People counting, vehicle detection, ADAS/DSM.</p></article><article><div class="product edge">SOENDEV</div><h3>Edge Computing</h3><p>Perangkat pemrosesan data di lokasi.</p></article><article><div class="product pcb">PCB</div><h3>Embedded Controller</h3><p>Desain board custom untuk IoT & otomasi.</p></article><article><div class="product wifi">Wi-Fi</div><h3>Network Monitoring</h3><p>Monitoring router, access point, dan bandwidth.</p></article></div></section>
+<section class="faq wrap section" id="faq"><div><small>FAQ</small><h2>Pertanyaan yang<br>Sering Diajukan</h2><p class="muted">Temukan jawaban untuk pertanyaan umum seputar solusi dan layanan SoenDev.</p><a href="mailto:hello@soendev.com">Punya pertanyaan lain? Hubungi kami ↗</a></div><div class="questions"><details open><summary>Apa saja solusi yang ditawarkan SoenDev?</summary><p>Kami menyediakan solusi IoT & monitoring, AI & computer vision, software & platform monitoring, serta desain dan produksi perangkat embedded.</p></details><details><summary>Apakah bisa custom sesuai kebutuhan?</summary><p>Ya. Sistem dapat disesuaikan dengan kebutuhan, kondisi lapangan, integrasi perangkat, dan skala operasional.</p></details><details><summary>Bagaimana proses implementasinya?</summary><p>Dimulai dari diskusi kebutuhan, perancangan, pengembangan, instalasi, integrasi, hingga pengujian.</p></details><details><summary>Apakah tersedia dukungan setelah implementasi?</summary><p>Dukungan teknis dan pengembangan lanjutan dapat dibicarakan sesuai ruang lingkup proyek.</p></details></div></section>
+<section class="testimonial wrap"><div class="avatar">SD</div><div><small>OUR PRINCIPLE</small><blockquote>“Teknologi harus memberikan dampak nyata di lapangan.”</blockquote><p>SoenDev menggabungkan pengalaman di dunia IoT, jaringan, embedded, dan AI vision untuk menghadirkan solusi yang andal, praktis, dan berkelanjutan.</p><b>SoenDev Team</b><small>Technology Engineering</small></div></section>
+<section class="final wrap" id="contact"><div><small>LET'S BUILD WHAT'S NEXT</small><h2>Siap Mewujudkan<br>Proyek Teknologi Anda?</h2><p>Diskusikan kebutuhan IoT, CCTV AI, atau sistem monitoring di lokasi Anda.</p><a class="pill" href="mailto:hello@soendev.com">◉ Hubungi Tim SoenDev</a></div></section></main>
+<footer><div class="foot wrap"><div><a class="brand" href="#"><b>S</b><strong>SoenDev<small>TECHNOLOGY SOLUTIONS</small></strong></a><p>Solusi teknologi berbasis IoT, AI Computer Vision, Software Platform, dan Embedded System.</p></div><div><b>Solusi</b><a href="#solutions">IoT & Monitoring</a><a href="#solutions">AI & Computer Vision</a><a href="#solutions">Software Platform</a><a href="#solutions">Embedded System</a></div><div><b>Produk</b><a href="#products">IoT Station</a><a href="#products">CCTV Analytics</a><a href="#products">Edge Computing</a><a href="#products">Embedded Controller</a></div><div><b>Perusahaan</b><a href="#about">Tentang Kami</a><a href="#projects">Proyek</a><a href="#contact">Kontak</a><a href="#faq">FAQ</a></div><div><b>Ikuti Kami</b><a href="mailto:hello@soendev.com">Email</a><a href="#contact">LinkedIn</a><a href="#contact">Instagram</a></div></div><div class="copyright wrap">© <span id="year"></span> SoenDev. All rights reserved. <span>Privacy · Terms</span></div></footer><script src="assets/js/main.js"></script></body></html>
