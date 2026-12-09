@@ -65,3 +65,17 @@
   .client-logo { min-height: 104px; padding: 14px; border-radius: 11px; }
   .client-logo img { height: 68px; }
 }
+
+/* Brochure download button in the Our Principle section */
+.brochure-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.brochure-download span {
+  font-size: 1.15em;
+  line-height: 1;
+}
