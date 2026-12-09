@@ -1363,3 +1363,16 @@ footer .brand-logo {
     width: 190px;
   }
 }
+
+.brochure-action {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 22px;
+}
+
+.brochure-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
