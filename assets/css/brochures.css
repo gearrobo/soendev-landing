@@ -1,0 +1,26 @@
+
+/* SoenDev brochure download catalog */
+.brochures-section { padding-top: 76px; padding-bottom: 76px; }
+.brochures-heading { max-width: 720px; margin: 0 auto 34px; text-align: center; }
+.brochures-heading small { color: #45b0e7; font-size: .76rem; font-weight: 800; letter-spacing: .16em; }
+.brochures-heading h2 { margin: 10px 0 12px; color: #071b35; font-family: "Manrope", sans-serif; font-size: clamp(1.65rem,3vw,2.35rem); line-height: 1.2; }
+.brochures-heading p { color: #64748b; line-height: 1.7; margin: 0; }
+.brochures-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.brochure-card { overflow: hidden; display: flex; flex-direction: column; border: 1px solid #e6edf5; border-radius: 18px; background: #fff; box-shadow: 0 8px 24px rgba(7,27,53,.045); transition: transform .2s ease,box-shadow .2s ease; }
+.brochure-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(7,27,53,.10); }
+.brochure-cover,.brochure-image { height: 190px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; padding: 22px; text-align: center; color: #fff; }
+.brochure-cover span { font-size: .75rem; font-weight: 800; letter-spacing: .16em; opacity: .9; }
+.brochure-cover strong { max-width: 290px; font: 800 1.2rem/1.25 "Manrope",sans-serif; }
+.dcim-cover { background: linear-gradient(135deg,#277ebf,#645cae 70%,#c43d71); }
+.iot-cover { background: linear-gradient(135deg,#0fbfae,#67aeb0); }
+.network-cover { background: linear-gradient(135deg,#123d72,#45b0e7); }
+.lamp-cover { background: linear-gradient(135deg,#f4a72d,#1687bd); }
+.leak-cover { background: linear-gradient(135deg,#287fbd,#c63d70); }
+.brochure-image { background: #edf6fc; padding: 12px; }
+.brochure-image img { width: 100%; height: 100%; object-fit: contain; }
+.brochure-info { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 20px; }
+.brochure-info h3 { margin: 0 0 8px; color: #071b35; font: 800 1rem/1.4 "Manrope",sans-serif; }
+.brochure-info p { margin: 0 0 18px; color: #64748b; font-size: .9rem; line-height: 1.6; }
+.brochure-info .pill { margin-top: auto; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+@media(max-width:900px) { .brochures-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:560px) { .brochures-section { padding-top: 52px; padding-bottom: 52px; } .brochures-grid { grid-template-columns: 1fr; gap: 14px; } .brochure-cover,.brochure-image { height: 175px; } }
